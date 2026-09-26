@@ -1,0 +1,135 @@
+using UnityEngine;
+using UnityEngine.UI;
+using UnityEngine.Events;
+using System.Runtime.CompilerServices;
+using NUnit.Framework;
+using System.Collections.Generic;
+using Unity.VisualScripting;
+
+[System.Serializable]
+public class InventorySlot
+{
+    public GameObject slot;
+    public UpgradeData data;
+    public int stacks;
+    public InventoryButton inventoryButton;
+
+    public InventorySlot(GameObject slot, UpgradeData data)
+    {
+        this.slot = slot;
+        this.data = data;
+        inventoryButton = slot.GetComponentInChildren<InventoryButton>();
+    }
+
+    public void Use()
+    {
+        data.ForceActivate();
+    }
+
+    public void ClearItem()
+    {
+        data = null;
+        stacks = 0;
+    }
+
+    public void UpdateInfo()
+    {
+        inventoryButton.UpdateInfo(data.text, data.activeSprite);
+    }
+}
+
+[CreateAssetMenu(fileName = "NewInventory", menuName = "Gameplay/Inventory/NewInventory")]
+public class InventoryData : ScriptableObject
+{
+    [SerializeField] private GameObject slotPrefab;
+    [SerializeField] private int slotCount;
+
+    public List<InventorySlot> slots;
+
+    public UnityEvent<GameObject> OnCreateSlot;
+    public UnityEvent OnSlotsChanged;
+
+    public void CreateSlots()
+    {
+        for (int i = 0; i < slotCount; i++)
+        {
+            OnCreateSlot?.Invoke(slotPrefab);
+        }
+    }
+
+    public void AddSlotToList(InventorySlot slot)
+    {
+        slots.Add(slot);
+    }
+
+    public void CompactSlots()
+    {
+        int insertIndex = 0;
+
+        for (int i = 0; i < slots.Count; i++)
+        {
+            if (slots[i].data != null)
+            {
+                if (i != insertIndex)
+                {
+                    //move this slots data into the first available gap
+                    slots[insertIndex].data = slots[i].data;
+                    slots[i].data = null;
+                }
+                insertIndex++;
+            }
+        }
+        OnSlotsChanged?.Invoke();
+    }
+
+    public void AddNewItem(UpgradeData data)
+    {
+        for (int i = 0;i < slots.Count;i++)
+        {
+            if (data.isStackable)
+            {
+                if (slots[i].data == data)
+                {
+                    if (data.maxStacks <= slots[i].stacks)
+                    {
+                        Debug.LogWarning("Too many stacks, cannot purchase more.");
+                        return;
+                    }
+                    slots[i].stacks++;
+                    Debug.Log("Item Added as stack");
+                    OnSlotsChanged?.Invoke();
+                    return;
+                }
+            }
+
+            if (slots[i].data == null)
+            {
+                slots[i].data = data;
+                Debug.Log("Item added as new");
+                slots[i].stacks++;
+                OnSlotsChanged?.Invoke();
+                return;
+            }
+        }
+        Debug.LogWarning("Inventory Full");
+    }
+
+    private void RemoveItem(int index)
+    {
+        slots[index].ClearItem();
+        CompactSlots();
+    }
+
+    public void UseItem(int index)
+    {
+        slots[index].Use();
+        if (slots[index].data.isConsumable)
+        {
+            slots[index].stacks--;
+            if (slots[index].stacks <= 0)
+            {
+                RemoveItem(index);
+            }
+        }
+    }
+}

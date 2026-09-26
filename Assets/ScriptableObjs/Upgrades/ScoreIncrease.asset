@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 0}
+  m_Name: ScoreIncrease
+  m_EditorClassIdentifier: Assembly-CSharp::StatChangerUpgrade
+  type: 0
+  text: ScoreIncrease
+  cost: 1
+  unlockMilestone: 1
+  isStackable: 0
+  maxStacks: 0
+  isConsumable: 0
+  lockImage: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
+  unlockImage: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
+  upgradeSprite: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
+  activeSprite: {fileID: 0}
+  currency: {fileID: 11400000, guid: 3248f2f4c95449547819f5bb90da5473, type: 2}
+  score: {fileID: 11400000, guid: 5ad1cf4d173dd18489e48c07786d9a40, type: 2}
+  inventoryData: {fileID: 0}
+  OnUpgradeLock:
+    m_PersistentCalls:
+      m_Calls: []
+  OnUpgradeUnlock:
+    m_PersistentCalls:
+      m_Calls: []
+  OnInfoChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  OnStatChange:
+    m_PersistentCalls:
+      m_Calls: []
+  newStats:
+  - 30
+  stats:
+  - {fileID: 11400000, guid: 5ad1cf4d173dd18489e48c07786d9a40, type: 2}

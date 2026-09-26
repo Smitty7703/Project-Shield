@@ -171,5 +171,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 51de6a99258623e42a4298173177e0cf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Projectile
-  speed: 5
-  killScore: 1
+  projData: {fileID: 11400000, guid: 9fede9da1297618449e6020fd92a61b2, type: 2}
+  spawnData: {fileID: 11400000, guid: db0ee46283e9e3846bfe060a78cb5455, type: 2}
+  score: {fileID: 11400000, guid: 5ad1cf4d173dd18489e48c07786d9a40, type: 2}
