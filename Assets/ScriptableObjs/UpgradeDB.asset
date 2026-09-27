@@ -13,9 +13,7 @@ MonoBehaviour:
   m_Name: UpgradeDB
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeDatabase
   upgrades:
-  - {fileID: 11400000, guid: eb279f15d365f3c49962d3fd0e789596, type: 2}
-  - {fileID: 11400000, guid: 70ee0f9e201275745bbc96b2b258b07a, type: 2}
-  - {fileID: 11400000, guid: 5cc372cd103c53b4cb1ba7295b23dbc6, type: 2}
-  - {fileID: 11400000, guid: adac5a1927140ad4ab0ce8f07e35863a, type: 2}
-  - {fileID: 11400000, guid: 21d03afd93032ec43b77897e3ccdda1c, type: 2}
+  - {fileID: 11400000, guid: a953f99db5302f14ba784c2e526bc430, type: 2}
+  - {fileID: 11400000, guid: 89950bb87df06634292939b14b7921b6, type: 2}
   storeSlotPrefab: {fileID: 5196885388012945824, guid: 27c6acc0f34f3df40bdf08214eef493e, type: 3}
+  milestoneData: {fileID: 11400000, guid: ded6d3aaecd102a478d74599813e6c7a, type: 2}

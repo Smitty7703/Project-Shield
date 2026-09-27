@@ -23,7 +23,14 @@ public class MilestoneData : ScriptableObject
 
     private void OnEnable()
     {
+        claimedThresholds.Clear();
         score.OnValueChanged.AddListener(HandleMilestone);
+    }
+
+    private void OnDisable()
+    {
+        score.OnValueChanged.RemoveListener(HandleMilestone);
+        claimedThresholds.Clear();
     }
 
     private void HandleMilestone(float s)
@@ -40,4 +47,6 @@ public class MilestoneData : ScriptableObject
             }
         }
     }
+
+
 }

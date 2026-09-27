@@ -3,8 +3,16 @@
   "WorkspaceRootPath": "E:\\GameDev\\GitHub\\Project-Shield-Prototype\\Project-Shield\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|e:\\gamedev\\github\\project-shield-prototype\\project-shield\\assets\\scripts(new)\\ui\\inventorydata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts(new)\\ui\\inventorydata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|e:\\gamedev\\github\\project-shield-prototype\\project-shield\\assets\\scripts(new)\\upgrades\\upgradedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts(new)\\upgrades\\upgradedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|e:\\gamedev\\github\\project-shield-prototype\\project-shield\\assets\\scripts(new)\\scoring\\milestonedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts(new)\\scoring\\milestonedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|e:\\gamedev\\github\\project-shield-prototype\\project-shield\\assets\\scripts(new)\\stat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts(new)\\stat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|e:\\gamedev\\github\\project-shield-prototype\\project-shield\\assets\\scripts(new)\\ui\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -15,40 +23,32 @@
       "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts(new)\\ui\\shopbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|e:\\gamedev\\github\\project-shield-prototype\\project-shield\\assets\\scripts(new)\\upgrades\\upgradedatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts(new)\\upgrades\\upgradedatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|e:\\gamedev\\github\\project-shield-prototype\\project-shield\\assets\\scripts(new)\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts(new)\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|e:\\gamedev\\github\\project-shield-prototype\\project-shield\\assets\\scripts(new)\\upgrades\\upgradedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts(new)\\upgrades\\upgradedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|e:\\gamedev\\github\\project-shield-prototype\\project-shield\\assets\\scripts(new)\\ui\\inventorybutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts(new)\\ui\\inventorybutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|e:\\gamedev\\github\\project-shield-prototype\\project-shield\\assets\\scripts(new)\\scoring\\milestonedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts(new)\\scoring\\milestonedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|e:\\gamedev\\github\\project-shield-prototype\\project-shield\\assets\\scripts(new)\\gameplay\\difficultycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts(new)\\gameplay\\difficultycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|e:\\gamedev\\github\\project-shield-prototype\\project-shield\\assets\\scripts(new)\\spawner\\spawnerdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts(new)\\spawner\\spawnerdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|e:\\gamedev\\github\\project-shield-prototype\\project-shield\\assets\\scripts(new)\\gameplay\\difficultycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts(new)\\gameplay\\difficultycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|e:\\gamedev\\github\\project-shield-prototype\\project-shield\\assets\\scripts(new)\\ui\\inventorybutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts(new)\\ui\\inventorybutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|e:\\gamedev\\github\\project-shield-prototype\\project-shield\\assets\\scripts(new)\\upgrades\\upgradedatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts(new)\\upgrades\\upgradedatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|e:\\gamedev\\github\\project-shield-prototype\\project-shield\\assets\\scripts(new)\\ui\\inventorydata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts(new)\\ui\\inventorydata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|e:\\gamedev\\github\\project-shield-prototype\\project-shield\\assets\\scripts(new)\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts(new)\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|e:\\gamedev\\github\\project-shield-prototype\\project-shield\\assets\\scripts(new)\\instantiateevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts(new)\\instantiateevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|e:\\gamedev\\github\\project-shield-prototype\\project-shield\\assets\\scripts(new)\\stat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts(new)\\stat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|e:\\gamedev\\github\\project-shield-prototype\\project-shield\\assets\\scripts(new)\\projectiles\\projectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -74,11 +74,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 201,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 9,
               "Title": "InventoryData.cs",
               "DocumentMoniker": "E:\\GameDev\\GitHub\\Project-Shield-Prototype\\Project-Shield\\Assets\\Scripts(New)\\UI\\InventoryData.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts(New)\\UI\\InventoryData.cs",
@@ -91,33 +91,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 1,
               "Title": "MilestoneData.cs",
               "DocumentMoniker": "E:\\GameDev\\GitHub\\Project-Shield-Prototype\\Project-Shield\\Assets\\Scripts(New)\\Scoring\\MilestoneData.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts(New)\\Scoring\\MilestoneData.cs",
               "ToolTip": "E:\\GameDev\\GitHub\\Project-Shield-Prototype\\Project-Shield\\Assets\\Scripts(New)\\Scoring\\MilestoneData.cs",
               "RelativeToolTip": "Assets\\Scripts(New)\\Scoring\\MilestoneData.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAsAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwBkAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-25T18:12:00.051Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 0,
               "Title": "UpgradeData.cs",
               "DocumentMoniker": "E:\\GameDev\\GitHub\\Project-Shield-Prototype\\Project-Shield\\Assets\\Scripts(New)\\Upgrades\\UpgradeData.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts(New)\\Upgrades\\UpgradeData.cs",
               "ToolTip": "E:\\GameDev\\GitHub\\Project-Shield-Prototype\\Project-Shield\\Assets\\Scripts(New)\\Upgrades\\UpgradeData.cs",
               "RelativeToolTip": "Assets\\Scripts(New)\\Upgrades\\UpgradeData.cs",
-              "ViewState": "AgIAAGsAAAAAAAAAAAAgwJIAAAArAAAAAAAAAA==",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwD8AAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-23T19:06:43.741Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "InventoryButton.cs",
               "DocumentMoniker": "E:\\GameDev\\GitHub\\Project-Shield-Prototype\\Project-Shield\\Assets\\Scripts(New)\\UI\\InventoryButton.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts(New)\\UI\\InventoryButton.cs",
@@ -130,7 +130,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 8,
               "Title": "UpgradeDatabase.cs",
               "DocumentMoniker": "E:\\GameDev\\GitHub\\Project-Shield-Prototype\\Project-Shield\\Assets\\Scripts(New)\\Upgrades\\UpgradeDatabase.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts(New)\\Upgrades\\UpgradeDatabase.cs",
@@ -157,11 +157,11 @@
         },
         {
           "DockedWidth": 199,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 6,
               "Title": "SpawnerData.cs",
               "DocumentMoniker": "E:\\GameDev\\GitHub\\Project-Shield-Prototype\\Project-Shield\\Assets\\Scripts(New)\\Spawner\\SpawnerData.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts(New)\\Spawner\\SpawnerData.cs",
@@ -174,46 +174,46 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "UIManager.cs",
               "DocumentMoniker": "E:\\GameDev\\GitHub\\Project-Shield-Prototype\\Project-Shield\\Assets\\Scripts(New)\\UI\\UIManager.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts(New)\\UI\\UIManager.cs",
               "ToolTip": "E:\\GameDev\\GitHub\\Project-Shield-Prototype\\Project-Shield\\Assets\\Scripts(New)\\UI\\UIManager.cs",
               "RelativeToolTip": "Assets\\Scripts(New)\\UI\\UIManager.cs",
-              "ViewState": "AgIAADcAAAAAAAAAAAAywFoAAAArAAAAAAAAAA==",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAUwDkAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-23T19:37:17.36Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 5,
               "Title": "DifficultyController.cs",
               "DocumentMoniker": "E:\\GameDev\\GitHub\\Project-Shield-Prototype\\Project-Shield\\Assets\\Scripts(New)\\Gameplay\\DifficultyController.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts(New)\\Gameplay\\DifficultyController.cs",
               "ToolTip": "E:\\GameDev\\GitHub\\Project-Shield-Prototype\\Project-Shield\\Assets\\Scripts(New)\\Gameplay\\DifficultyController.cs",
               "RelativeToolTip": "Assets\\Scripts(New)\\Gameplay\\DifficultyController.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAIwBcAAAA0AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-25T18:15:12.819Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "ShopButton.cs",
               "DocumentMoniker": "E:\\GameDev\\GitHub\\Project-Shield-Prototype\\Project-Shield\\Assets\\Scripts(New)\\UI\\ShopButton.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts(New)\\UI\\ShopButton.cs",
               "ToolTip": "E:\\GameDev\\GitHub\\Project-Shield-Prototype\\Project-Shield\\Assets\\Scripts(New)\\UI\\ShopButton.cs",
               "RelativeToolTip": "Assets\\Scripts(New)\\UI\\ShopButton.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAcwBQAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-24T17:42:23.945Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 10,
               "Title": "GameManager.cs",
               "DocumentMoniker": "E:\\GameDev\\GitHub\\Project-Shield-Prototype\\Project-Shield\\Assets\\Scripts(New)\\GameManager.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts(New)\\GameManager.cs",
@@ -221,25 +221,11 @@
               "RelativeToolTip": "Assets\\Scripts(New)\\GameManager.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-25T17:07:28.989Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-09-25T17:07:28.989Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "InstantiateEvent.cs",
-              "DocumentMoniker": "E:\\GameDev\\GitHub\\Project-Shield-Prototype\\Project-Shield\\Assets\\Scripts(New)\\InstantiateEvent.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts(New)\\InstantiateEvent.cs",
-              "ToolTip": "E:\\GameDev\\GitHub\\Project-Shield-Prototype\\Project-Shield\\Assets\\Scripts(New)\\InstantiateEvent.cs",
-              "RelativeToolTip": "Assets\\Scripts(New)\\InstantiateEvent.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-25T17:21:01.305Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 2,
               "Title": "Stat.cs",
               "DocumentMoniker": "E:\\GameDev\\GitHub\\Project-Shield-Prototype\\Project-Shield\\Assets\\Scripts(New)\\Stat.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts(New)\\Stat.cs",
@@ -252,6 +238,18 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "InstantiateEvent.cs",
+              "DocumentMoniker": "E:\\GameDev\\GitHub\\Project-Shield-Prototype\\Project-Shield\\Assets\\Scripts(New)\\InstantiateEvent.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts(New)\\InstantiateEvent.cs",
+              "ToolTip": "E:\\GameDev\\GitHub\\Project-Shield-Prototype\\Project-Shield\\Assets\\Scripts(New)\\InstantiateEvent.cs",
+              "RelativeToolTip": "Assets\\Scripts(New)\\InstantiateEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-25T17:21:01.305Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 12,
               "Title": "Projectile.cs",
               "DocumentMoniker": "E:\\GameDev\\GitHub\\Project-Shield-Prototype\\Project-Shield\\Assets\\Scripts(New)\\Projectiles\\Projectile.cs",
@@ -260,8 +258,7 @@
               "RelativeToolTip": "Assets\\Scripts(New)\\Projectiles\\Projectile.cs",
               "ViewState": "AgIAAAoAAAAAAAAAAAAcwCIAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-25T18:14:47.177Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-09-25T18:14:47.177Z"
             },
             {
               "$type": "Document",
@@ -273,8 +270,7 @@
               "RelativeToolTip": "Assets\\Scripts(New)\\Instantiator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-25T17:12:22.948Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-09-25T17:12:22.948Z"
             },
             {
               "$type": "Document",

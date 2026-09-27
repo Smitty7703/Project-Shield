@@ -15,13 +15,10 @@ public class ShopButton : MonoBehaviour
     {
         this.data = data;
         UpdateInfo(data.cost, data.text, data.upgradeSprite);
-    }
-
-    private void OnEnable()
-    {
         data.OnUpgradeLock.AddListener(DisplayLockedState);
         data.OnUpgradeUnlock.AddListener(DisplayUnlockedState);
         data.OnInfoChanged.AddListener(UpdateInfo);
+        data.LockUpgrade();
     }
 
     private void OnDisable()
@@ -48,6 +45,7 @@ public class ShopButton : MonoBehaviour
     {
         button.gameObject.SetActive(true);
         lockImageSlot.sprite = unlocked;
+        Debug.Log("Displaying Unlocked State");
     }
 
     public void OnButtonClick()

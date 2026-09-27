@@ -18,6 +18,7 @@ public class UpgradeData : ScriptableObject
     public string text;
     public int cost;
     public int unlockMilestone;
+    public bool locked = true;
 
     [Header("Extras")]
     public bool isStackable;
@@ -31,8 +32,7 @@ public class UpgradeData : ScriptableObject
     public Sprite activeSprite;//sprite for activatable inventory items
 
     [Header("Dependencies")]
-    [SerializeField] private Stat currency;
-    [SerializeField] private Stat score;
+    [SerializeField] protected Stat currency;
     [SerializeField] protected InventoryData inventoryData;
     
 
@@ -41,25 +41,31 @@ public class UpgradeData : ScriptableObject
     public UnityEvent<Sprite> OnUpgradeUnlock;
     public UnityEvent<int, string, Sprite> OnInfoChanged;
 
-    private void OnEnable()
-    {
-        score.OnValueChanged.AddListener(TryUnlock);
-    }
-
     public void LockUpgrade()
     {
+        locked = true;
         OnUpgradeLock?.Invoke(lockImage);
+        Debug.Log("Upgrade Locked");
     }
 
     public void UnlockUpgrade()
     {
+        locked = false;
         OnUpgradeUnlock?.Invoke(unlockImage);
+        Debug.Log("Upgrade Unlocked");
     }
 
     public virtual void TryPurchase()
     {
-        if (currency.value < cost) return;
-        //purchase logic
+        if (currency.value < cost)
+        {
+            Debug.Log("Not enough currency, no sale");
+            return;
+        }
+        Purchase();
+    }
+    protected virtual void Purchase()
+    {
         currency.AdjustValue(-cost);
     }
 
@@ -68,88 +74,11 @@ public class UpgradeData : ScriptableObject
         OnInfoChanged?.Invoke(cost, text, sprite);
     }
 
-    public void TryUnlock(float currentMilestone)
+    public void TryUnlock(int currentMilestone)
     {
-        if (currentMilestone == unlockMilestone)
+        if (currentMilestone >= unlockMilestone && locked)
             UnlockUpgrade();
     }
 
     public virtual void ForceActivate() { }
-}
-
-[CreateAssetMenu(fileName = "InstantiatorUpgrade", menuName = "Upgrades/InstantiatorUpgrade")]
-public class InstantiatorUpgrade : UpgradeData
-{
-    [SerializeField] private List<GameObject> prefabs;
-    [SerializeField] private List<Vector2> positions;
-    [SerializeField] private bool isChildOfCore;
-    [SerializeField] private InstantiateEvent instantiateChannel;
-    
-
-    public void StartInstantiate()
-    {
-        for (int i = 0;  i < prefabs.Count; i++)
-        {
-            instantiateChannel?.Raise(prefabs[i], positions[i]); //add if childofCore later
-        }
-    }
-
-    public override void TryPurchase()
-    {
-        base.TryPurchase();
-        if (type == UpgradeType.Passive)
-        {
-            StartInstantiate();
-        }
-        if (type == UpgradeType.Active)
-        {
-            inventoryData.AddNewItem(this);
-        }
-    }
-
-    public override void ForceActivate()
-    {
-        StartInstantiate();
-    }
-}
-
-[CreateAssetMenu(fileName = "StatChangerUpgrade", menuName = "Upgrades/StatChangerUpgrade")]
-public class StatChangerUpgrade : UpgradeData
-{
-    public UnityEvent<float> OnStatChange;
-    [SerializeField] private List<float> newStats;
-    [SerializeField] private List<Stat> stats;
-
-
-    private void OnEnable()
-    {
-        if (OnStatChange == null)
-            OnStatChange = new UnityEvent<float>();
-    }
-
-    public void ChangeStats()
-    {
-        for (int i = 0; i < newStats.Count; i++)
-        {
-            stats[i].AdjustValue(newStats[i]);
-        }
-    }
-
-    public override void TryPurchase()
-    {
-        base.TryPurchase();
-        if (type== UpgradeType.Passive)
-        {
-            ChangeStats();
-        }
-        if (type== UpgradeType.Active)
-        {
-            inventoryData.AddNewItem(this);
-        }
-    }
-
-    public override void ForceActivate()
-    {
-        ChangeStats();
-    }
 }

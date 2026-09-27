@@ -82,9 +82,9 @@ public class InventoryData : ScriptableObject
         OnSlotsChanged?.Invoke();
     }
 
-    public void AddNewItem(UpgradeData data)
+    public bool AddNewItem(UpgradeData data)
     {
-        for (int i = 0;i < slots.Count;i++)
+        for (int i = 0; i < slots.Count; i++)
         {
             if (data.isStackable)
             {
@@ -93,12 +93,12 @@ public class InventoryData : ScriptableObject
                     if (data.maxStacks <= slots[i].stacks)
                     {
                         Debug.LogWarning("Too many stacks, cannot purchase more.");
-                        return;
+                        return false;
                     }
                     slots[i].stacks++;
                     Debug.Log("Item Added as stack");
                     OnSlotsChanged?.Invoke();
-                    return;
+                    return true;
                 }
             }
 
@@ -108,10 +108,11 @@ public class InventoryData : ScriptableObject
                 Debug.Log("Item added as new");
                 slots[i].stacks++;
                 OnSlotsChanged?.Invoke();
-                return;
+                return true;
             }
         }
         Debug.LogWarning("Inventory Full");
+        return false;
     }
 
     private void RemoveItem(int index)

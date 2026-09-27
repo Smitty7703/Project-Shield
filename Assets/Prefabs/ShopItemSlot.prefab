@@ -12,7 +12,6 @@ GameObject:
   - component: {fileID: 5787825026069112745}
   - component: {fileID: 7935085621693266863}
   - component: {fileID: 8945964823292271065}
-  - component: {fileID: 9170137070180964368}
   m_Layer: 5
   m_Name: ShopItemButton
   m_TagString: Untagged
@@ -123,7 +122,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 9170137070180964368}
+      - m_Target: {fileID: 2097929624674919938}
         m_TargetAssemblyTypeName: ShopButton, Assembly-CSharp
         m_MethodName: OnButtonClick
         m_Mode: 1
@@ -135,24 +134,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
---- !u!114 &9170137070180964368
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1544207532444696601}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ab67c1519d21ebc4086f43bd133a945e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ShopButton
-  data: {fileID: 11400000, guid: eb279f15d365f3c49962d3fd0e789596, type: 2}
-  nameTextArea: {fileID: 6957469636430057874}
-  costTextArea: {fileID: 1578003141934655972}
-  upgradeImageSlot: {fileID: 7935085621693266863}
-  lockImageSlot: {fileID: 3532471120481931097}
-  button: {fileID: 8945964823292271065}
 --- !u!1 &4481652379277764118
 GameObject:
   m_ObjectHideFlags: 0
@@ -301,6 +282,8 @@ GameObject:
   - component: {fileID: 7802822782276180886}
   - component: {fileID: 438832891479649875}
   - component: {fileID: 3532471120481931097}
+  - component: {fileID: 7624579200106617823}
+  - component: {fileID: 2097929624674919938}
   m_Layer: 5
   m_Name: ShopItemSlot
   m_TagString: Untagged
@@ -326,7 +309,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_SizeDelta: {x: 380, y: 120}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &438832891479649875
 CanvasRenderer:
@@ -366,6 +349,46 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &7624579200106617823
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5196885388012945824}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 306cc8c2b49d7114eaa3623786fc2126, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.LayoutElement
+  m_IgnoreLayout: 0
+  m_MinWidth: 380
+  m_MinHeight: 120
+  m_PreferredWidth: 380
+  m_PreferredHeight: 120
+  m_FlexibleWidth: -1
+  m_FlexibleHeight: -1
+  m_LayoutPriority: 1
+  m_MaxWidth: -1
+  m_MaxHeight: -1
+--- !u!114 &2097929624674919938
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5196885388012945824}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab67c1519d21ebc4086f43bd133a945e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShopButton
+  data: {fileID: 0}
+  nameTextArea: {fileID: 6957469636430057874}
+  costTextArea: {fileID: 1578003141934655972}
+  upgradeImageSlot: {fileID: 7935085621693266863}
+  lockImageSlot: {fileID: 3532471120481931097}
+  button: {fileID: 8945964823292271065}
 --- !u!1 &7563238093288636334
 GameObject:
   m_ObjectHideFlags: 0
