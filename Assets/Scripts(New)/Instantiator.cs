@@ -4,11 +4,13 @@ public class Instantiator : MonoBehaviour
 {
     public InstantiateEvent channel;
 
-    private void OnEnable() => channel.OnInstantiate += HandleInstantiate;
-    private void OnDisable() => channel.OnInstantiate -= HandleInstantiate;
+    private void OnEnable() => channel.OnInstantiate.AddListener(HandleInstantiate);
+    
+    private void OnDisable() => channel.OnInstantiate.RemoveListener(HandleInstantiate);
 
-    private void HandleInstantiate(GameObject prefab, Vector2 position)
+    private void HandleInstantiate(GameObject prefab, Transform parent, Vector2 position)
     {
-        Instantiate(prefab, position, Quaternion.identity);
+        GameObject obj = Instantiate(prefab, parent);
+        obj.transform.position = position;
     }
 }

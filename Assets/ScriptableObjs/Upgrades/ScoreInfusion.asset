@@ -9,17 +9,19 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 0}
+  m_Script: {fileID: 11500000, guid: 2d69e00b94348c54cbdd0040084c050c, type: 3}
   m_Name: ScoreInfusion
   m_EditorClassIdentifier: Assembly-CSharp::StatChangerUpgrade
   type: 1
-  text: Score Infusion
+  text: INCREASE SCORE
   cost: 1
   unlockMilestone: 1
-  locked: 0
+  locked: 1
   isStackable: 1
   maxStacks: 5
   isConsumable: 1
+  maxTiers: 0
+  currentTier: 0
   lockImage: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
   unlockImage: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
   upgradeSprite: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
@@ -38,7 +40,8 @@ MonoBehaviour:
   OnStatChange:
     m_PersistentCalls:
       m_Calls: []
-  newStats:
-  - 25
-  stats:
-  - {fileID: 11400000, guid: 5ad1cf4d173dd18489e48c07786d9a40, type: 2}
+  tierDatasets:
+  - stats:
+    - {fileID: 11400000, guid: 5ad1cf4d173dd18489e48c07786d9a40, type: 2}
+    adjustments:
+    - 30

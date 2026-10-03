@@ -5,48 +5,96 @@ using UnityEngine.Events;
 using System.Collections.Generic;
 
 [System.Serializable]
-public class Milestone
+public class RewardMilestone
 {
     public int scoreGoal;
     public int currencyReward;
 }
 
+[System.Serializable]
+public class DifficultyMilestone
+{
+    public int scoreGoal;
+    public SpawnWave wave;
+}
+
+
 [CreateAssetMenu(fileName = "Milestone", menuName = "Gameplay/Reward/Milestone")]
 public class MilestoneData : ScriptableObject
 {
-    [SerializeField] private List<Milestone> milestones = new List<Milestone>();
-    private HashSet<int> claimedThresholds = new HashSet<int>();
+    [Header("Dependencies")]
+    [SerializeField] private GameActionsSO gameActions;
+
+    [SerializeField] private List<RewardMilestone> rewardMilestones = new List<RewardMilestone>();
+    [SerializeField] private List<DifficultyMilestone> difficultyMilestones = new List<DifficultyMilestone>();
+    private HashSet<int> claimedRewardThresholds = new HashSet<int>();
+    private HashSet<int> claimedDifficultyThresholds = new HashSet<int>();
 
     [SerializeField] private Stat score;
     [SerializeField] private Stat currency;
-    public UnityEvent<int> OnMilestoneScore;
+    public UnityEvent<int> OnRewardMilestone;
+    public UnityEvent<SpawnWave> OnDifficultyMilestone;
 
     private void OnEnable()
     {
-        claimedThresholds.Clear();
-        score.OnValueChanged.AddListener(HandleMilestone);
+        claimedRewardThresholds.Clear();
+        claimedDifficultyThresholds.Clear();
+
+        score.OnValueChanged.AddListener(HandleMilestones);
+
+        gameActions.OnGameLoad.AddListener(LoadMilestones);
+
+        HandleMilestones(0);
     }
 
     private void OnDisable()
     {
-        score.OnValueChanged.RemoveListener(HandleMilestone);
-        claimedThresholds.Clear();
+        claimedRewardThresholds.Clear();
+        claimedDifficultyThresholds.Clear();
+
+        score.OnValueChanged.RemoveListener(HandleMilestones);
+
+        gameActions.OnGameLoad.RemoveListener(LoadMilestones);
     }
 
-    private void HandleMilestone(float s)
+    private void HandleMilestones(float s)
     {
         Debug.Log("handle milestone called");
-        foreach (var milestone in milestones)
+        foreach (var milestone in rewardMilestones)
         {
-            if (s >= milestone.scoreGoal && !claimedThresholds.Contains(milestone.scoreGoal))
+            if (s >= milestone.scoreGoal && !claimedRewardThresholds.Contains(milestone.scoreGoal))
             {
-                Debug.Log("claiming milestone");
-                OnMilestoneScore?.Invoke(milestone.scoreGoal);
+                OnRewardMilestone?.Invoke(milestone.scoreGoal);
                 currency.AdjustValue(milestone.currencyReward);
-                claimedThresholds.Add(milestone.scoreGoal);
+                claimedRewardThresholds.Add(milestone.scoreGoal);
+            }
+        }
+        foreach (var milestone in difficultyMilestones)
+        {
+            if (s >= milestone.scoreGoal && !claimedDifficultyThresholds.Contains(milestone.scoreGoal))
+            {
+                OnDifficultyMilestone?.Invoke(milestone.wave);
+                claimedDifficultyThresholds.Add(milestone.scoreGoal);
             }
         }
     }
 
-
+    private void LoadMilestones(SaveData data)
+    {
+        foreach (var milestone in rewardMilestones)
+        {
+            if (score.value >= milestone.scoreGoal && !claimedRewardThresholds.Contains(milestone.scoreGoal))
+            {
+                claimedRewardThresholds.Add(milestone.scoreGoal);
+            }
+        }
+        foreach (var milestone in difficultyMilestones)
+        {
+            if (score.value >= milestone.scoreGoal && !claimedDifficultyThresholds.Contains(milestone.scoreGoal))
+            {
+                claimedDifficultyThresholds.Add(milestone.scoreGoal);
+                OnDifficultyMilestone?.Invoke(milestone.wave);
+            }
+        }
+    }
 }

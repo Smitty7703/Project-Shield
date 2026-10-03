@@ -1,21 +1,28 @@
 using System.Collections.Generic;
 using UnityEngine;
 
+[System.Serializable]
+public class TierDataInstantiator
+{
+    public List<GameObject> prefabs;
+    public List<Vector2> positions;
+    public List<Transform> parents;
+}
+
 [CreateAssetMenu(fileName = "InstantiatorUpgrade", menuName = "Upgrades/InstantiatorUpgrade")]
 public class InstantiatorUpgrade : UpgradeData
 {
-    [SerializeField] private List<GameObject> prefabs;
-    [SerializeField] private List<Vector2> positions;
-    [SerializeField] private bool isChildOfCore;
     [SerializeField] private InstantiateEvent instantiateChannel;
-
+    [SerializeField] private List<TierDataInstantiator> tierDatasets = new List<TierDataInstantiator>();
 
     public void StartInstantiate()
     {
-        for (int i = 0; i < prefabs.Count; i++)
+        TierDataInstantiator data = tierDatasets[currentTier];
+        for (int i = 0; i < data.prefabs.Count; i++)
         {
-            instantiateChannel?.Raise(prefabs[i], positions[i]); //add if childofCore later
+            instantiateChannel?.Raise(data.prefabs[i], data.parents[i], data.positions[i]); //add if childofCore later
         }
+        if (currentTier < maxTiers) currentTier++;
     }
 
     protected override void Purchase()

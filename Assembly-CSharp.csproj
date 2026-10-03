@@ -60,6 +60,7 @@
     <Compile Include="Assets\Input\PlayerControls.cs" />
     <Compile Include="Assets\Scripts(New)\UI\ShopButton.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark02.cs" />
+    <Compile Include="Assets\Scripts(New)\SaveLoad.cs" />
     <Compile Include="Assets\Scripts(New)\Scoring\MilestoneData.cs" />
     <Compile Include="Assets\Scripts(New)\Spawner\SpawnerData.cs" />
     <Compile Include="Assets\Scripts(New)\Upgrades\StatChangerUpgrade.cs" />
@@ -93,6 +94,7 @@
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_FrameRateCounter.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark01.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TextMeshSpawner.cs" />
+    <Compile Include="Assets\Scripts(New)\GameActionsSO.cs" />
     <Compile Include="Assets\Scripts(New)\Gameplay\DifficultyController.cs" />
     <Compile Include="Assets\Scripts(New)\Upgrades\InstantiatorUpgrade.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\CameraController.cs" />

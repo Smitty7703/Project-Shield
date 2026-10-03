@@ -1,22 +1,34 @@
 using UnityEngine;
 using System.Collections.Generic;
+using Unity.VisualScripting;
+using UnityEngine.Events;
 
 [CreateAssetMenu(fileName = "UpgradeDatabase", menuName = "Gameplay/Store/UpgradeDatabase")]
 public class UpgradeDatabase : ScriptableObject
 {
+    [Header("Dependencies")]
+    [SerializeField] private GameActionsSO gameActions;
+    [SerializeField] private MilestoneData milestoneData;
+
+    [Header("Database Info")]
+    public List<UpgradeData> defaultUpgradeData;
     public List<UpgradeData> upgrades;
     public GameObject storeSlotPrefab;
 
-    [SerializeField] private MilestoneData milestoneData;
+    [Header("Events")]
+    public UnityEvent OnUpgradesLoaded;
+
 
     private void OnEnable()
     {
-        milestoneData.OnMilestoneScore?.AddListener(UnlockUpgrades);
+        milestoneData.OnRewardMilestone?.AddListener(UnlockUpgrades);
+        gameActions.OnGameLoad.AddListener(Load);
     }
 
     private void OnDisable()
     {
-        milestoneData.OnMilestoneScore?.RemoveListener(UnlockUpgrades);
+        milestoneData.OnRewardMilestone?.RemoveListener(UnlockUpgrades);
+        gameActions.OnGameLoad.RemoveListener(Load);
     }
 
     private void UnlockUpgrades(int score)
@@ -25,5 +37,19 @@ public class UpgradeDatabase : ScriptableObject
         {
             upgrade.TryUnlock(score);
         }
+    }
+
+    public void Load(SaveData data)
+    {
+        UnlockUpgrades(data.score);
+        if (data.upgrades != null)
+        {
+            this.upgrades = data.upgrades;
+        }
+        else
+        {
+            this.upgrades = defaultUpgradeData;
+        }
+        OnUpgradesLoaded?.Invoke();
     }
 }

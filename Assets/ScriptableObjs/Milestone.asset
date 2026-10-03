@@ -12,17 +12,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bf19d96611db4574694acb4598e3cd65, type: 3}
   m_Name: Milestone
   m_EditorClassIdentifier: Assembly-CSharp::ScoreData
-  milestones:
+  gameActions: {fileID: 11400000, guid: 312ee9e651ea01b4ab8925eb853d3079, type: 2}
+  rewardMilestones:
   - scoreGoal: 1
     currencyReward: 10
-  - scoreGoal: 25
-    currencyReward: 3
-  - scoreGoal: 50
-    currencyReward: 5
-  - scoreGoal: 100
-    currencyReward: 10
+  difficultyMilestones:
+  - scoreGoal: 0
+    wave:
+      projectiles:
+      - prefab: {fileID: 6044266939862380463, guid: 49879242b0934814f9e6b244406099fb, type: 3}
+        weight: 5
+  - scoreGoal: 30
+    wave:
+      projectiles:
+      - prefab: {fileID: 6044266939862380463, guid: 49879242b0934814f9e6b244406099fb, type: 3}
+        weight: 10
+      - prefab: {fileID: 6044266939862380463, guid: 35ae0af979146c6418c18ce4bf4fe025, type: 3}
+        weight: 2
   score: {fileID: 11400000, guid: 5ad1cf4d173dd18489e48c07786d9a40, type: 2}
   currency: {fileID: 11400000, guid: 3248f2f4c95449547819f5bb90da5473, type: 2}
-  OnMilestoneScore:
+  OnRewardMilestone:
+    m_PersistentCalls:
+      m_Calls: []
+  OnDifficultyMilestone:
     m_PersistentCalls:
       m_Calls: []

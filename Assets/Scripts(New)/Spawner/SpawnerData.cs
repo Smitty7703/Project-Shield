@@ -2,6 +2,8 @@ using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.Events;
 using System.Collections.Generic;
+using JetBrains.Annotations;
+using Unity.Collections.Tests.CoreCLR.TestJobs;
 
 [System.Serializable]
 public class ProjectileEntry
@@ -20,77 +22,92 @@ public class ActiveProjectilePool
     public ActiveProjectilePool(GameObject prefab) => this.prefab = prefab;
 }
 
+[System.Serializable]
+public class SpawnWave
+{
+    public List<ProjectileEntry> projectiles;
+}
+
 [CreateAssetMenu(fileName = "SpawnerData", menuName = "Gameplay/Spawner/SpawnerData")]
 public class SpawnerData : ScriptableObject
 {
-    public UnityEvent<float> radiusChangeEvent;
-    public UnityEvent<float> intervalChangeEvent;
-    public UnityEvent<List<ProjectileEntry>, int> populateEvent;
-    public UnityEvent<bool> allowSpawnEvent;
-    public UnityEvent<Vector2> offloadPosEvent;
+    [Header("Dependencies")]
+    [SerializeField] private MilestoneData milestoneData;
+    [SerializeField] private GameActionsSO gameActions;
 
-    private float spawnRadius;
-    [SerializeField] private float spawnInterval;
-    [SerializeField] private int spawnCountMultiplier;
+    [Header("Events")]
+    public UnityEvent<SpawnWave, int> populateEvent;
+
+    [Header("Stats")]
+    public float spawnRadius;
+    public float spawnInterval;
+    [SerializeField] private float initialSpawnInterval;
+    public float minSpawnInterval;
+    public int spawnCountMultiplier;
     public Vector2 offloadPos;
+    public bool allowSpawn;
 
-    [SerializeField] private List<ProjectileEntry> projectileEntries = new List<ProjectileEntry>();
+    [Header("Projectiles")]
+    [SerializeField] private SpawnWave waveData;
     [SerializeField] private List<ActiveProjectilePool> pooledProjectiles = new List<ActiveProjectilePool>();
 
     private void OnEnable()
     {
-        if (radiusChangeEvent == null)
-            radiusChangeEvent = new UnityEvent<float>();
-        if (intervalChangeEvent == null)
-            intervalChangeEvent = new UnityEvent<float>();
-        if (populateEvent == null)
-            populateEvent = new UnityEvent<List<ProjectileEntry>, int>();
-        if (offloadPosEvent == null)
-            offloadPosEvent = new UnityEvent<Vector2>();
-        offloadPosEvent.Invoke(offloadPos);
+        milestoneData.OnDifficultyMilestone.AddListener(UpdateSpawnData);
+        gameActions.OnStartGame.AddListener(StartGame);
+        spawnInterval = initialSpawnInterval;
     }
 
     private void OnDisable()
     {
         pooledProjectiles.Clear();
+        milestoneData.OnDifficultyMilestone.RemoveListener(UpdateSpawnData);
     }
 
-    public void AddProjectileEntry(ProjectileEntry entry)//scriptable which saves milestones when entries should be added will invoke this method
+    private void StartGame()
     {
-        projectileEntries.Add(entry);
         PopulatePools();
+        SetAllowSpawn(true);
+    }
+
+
+    public void UpdateSpawnData(SpawnWave entry)//scriptable which saves milestones when entries should be added will invoke this method
+    {
+        waveData = entry;
+        PopulatePools();
+        Debug.Log($"Updating SpawnData with new waveData: {waveData}.");
     }
 
     public GameObject ChooseWeightedPrefab()
     {
         float totalWeight = 0f;
-        foreach (var entry in projectileEntries) totalWeight += entry.weight;
+        foreach (var entry in waveData.projectiles) totalWeight += entry.weight;
 
         float roll = Random.Range(0f, totalWeight);
         float cumulative = 0f;
 
-        foreach (var entry in projectileEntries)
+        foreach (var entry in waveData.projectiles)
         {
             cumulative += entry.weight;
             if (roll <= cumulative) return entry.prefab;
         }
-        return projectileEntries[projectileEntries.Count - 1].prefab; //Should never happen but just in case
+        return waveData.projectiles[waveData.projectiles.Count - 1].prefab; //Should never happen but just in case
     }
 
-    public void PopulatePools() => populateEvent.Invoke(projectileEntries, spawnCountMultiplier);
+    public void PopulatePools() => populateEvent.Invoke(waveData, spawnCountMultiplier);
 
     public void SetSpawnRadius(float radius)
     {
         spawnRadius = radius;
-        radiusChangeEvent.Invoke(spawnRadius);
     }
 
     public void SetSpawnInterval(float interval)
     {
-        intervalChangeEvent.Invoke(spawnInterval);
+        spawnInterval = Mathf.Max(minSpawnInterval, interval);
     }
 
     public void AdjustSpawnInterval(float i) => SetSpawnInterval(i + spawnInterval);
 
     public void AdjustSpawnRadius(float r) => SetSpawnRadius(r + spawnRadius);
+    public void SetAllowSpawn(bool allow) => allowSpawn = allow;
 }

@@ -10,6 +10,8 @@ public enum UpgradeType
     Active //Moved to the inventory to be activated at a later time by the player.
 }
 
+//In the near future, a system must be added for upgrades which have multiple tiers and their behaviors in those tiers
+
 public class UpgradeData : ScriptableObject
 {
     [Header("Identifying Data")]
@@ -24,6 +26,8 @@ public class UpgradeData : ScriptableObject
     public bool isStackable;
     public int maxStacks;
     public bool isConsumable;
+    public int maxTiers;
+    [SerializeField] protected int currentTier;
 
     [Header("Sprites")]
     public Sprite lockImage;//this will eventually be something else with an animation for unlocking (not available with sprite)

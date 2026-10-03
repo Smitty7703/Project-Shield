@@ -41,6 +41,12 @@ public class InventorySlot
 [CreateAssetMenu(fileName = "NewInventory", menuName = "Gameplay/Inventory/NewInventory")]
 public class InventoryData : ScriptableObject
 {
+    [Header("Dependencies")]
+    [SerializeField] private GameActionsSO gameActions;
+    [SerializeField] private Stat score;
+    [SerializeField] private Stat currency;
+
+    [Header("Inventory Info")]
     [SerializeField] private GameObject slotPrefab;
     [SerializeField] private int slotCount;
 
@@ -48,6 +54,16 @@ public class InventoryData : ScriptableObject
 
     public UnityEvent<GameObject> OnCreateSlot;
     public UnityEvent OnSlotsChanged;
+
+    private void OnEnable()
+    {
+        gameActions.OnGameLoad.AddListener(Load);
+    }
+
+    private void OnDisable()
+    {
+        gameActions.OnGameLoad.RemoveListener(Load);
+    }
 
     public void CreateSlots()
     {
@@ -84,6 +100,7 @@ public class InventoryData : ScriptableObject
 
     public bool AddNewItem(UpgradeData data)
     {
+        if (data == null) return false;
         for (int i = 0; i < slots.Count; i++)
         {
             if (data.isStackable)
@@ -131,6 +148,28 @@ public class InventoryData : ScriptableObject
             {
                 RemoveItem(index);
             }
+        }
+    }
+
+    private bool LoadItem(UpgradeData data)
+    {
+        if (data == null) return false;
+        for (int i = 0; i < slots.Count; i++)
+        {
+            slots[i].data = data;
+            return true;
+        }
+        return false;
+    }
+
+    public void Load(SaveData data)
+    {
+        score.SetValue(data.score);
+        currency.SetValue(data.currency);
+        if (data.inventorySlots == null) return;
+        foreach (InventorySlot slot in data.inventorySlots)
+        {
+            LoadItem(slot.data);
         }
     }
 }

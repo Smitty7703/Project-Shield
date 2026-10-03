@@ -33,7 +33,7 @@ public class DifficultyController : ScriptableObject
     {
         float interval = GetSpawnIntervalForScore(score);
         spawnerData.SetSpawnInterval(interval);
-        Debug.Log($"Setting new spawn interval to {interval} seconds.");
+        Debug.Log($"Setting new spawn interval to {interval} seconds. Score read as {score}.");
     }
 
     private float GetSpawnIntervalForScore(float score)

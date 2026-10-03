@@ -1,13 +1,20 @@
+using JetBrains.Annotations;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
+
+[System.Serializable]
+public class TierDataStat
+{
+    public List<Stat> stats;
+    public List<float> adjustments;
+}
 
 [CreateAssetMenu(fileName = "StatChangerUpgrade", menuName = "Upgrades/StatChangerUpgrade")]
 public class StatChangerUpgrade : UpgradeData
 {
     public UnityEvent<float> OnStatChange;
-    [SerializeField] private List<float> newStats;
-    [SerializeField] private List<Stat> stats;
+    [SerializeField] private List<TierDataStat> tierDatasets = new List<TierDataStat>();
 
 
     private void OnEnable()
@@ -18,9 +25,10 @@ public class StatChangerUpgrade : UpgradeData
 
     public void ChangeStats()
     {
-        for (int i = 0; i < newStats.Count; i++)
+        TierDataStat data = tierDatasets[currentTier];
+        for (int i = 0; i < data.stats.Count; i++)
         {
-            stats[i].AdjustValue(newStats[i]);
+            data.stats[i].AdjustValue(data.adjustments[i]);
         }
     }
 

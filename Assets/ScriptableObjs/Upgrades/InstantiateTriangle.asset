@@ -9,17 +9,19 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 0}
+  m_Script: {fileID: 11500000, guid: b6713b41971284d46a75bfc9be4195a3, type: 3}
   m_Name: InstantiateTriangle
   m_EditorClassIdentifier: Assembly-CSharp::InstantiatorUpgrade
-  type: 1
-  text: InstantiateTriangle
+  type: 0
+  text: INSTANTIATE TRIANGLE
   cost: 1
   unlockMilestone: 1
-  locked: 0
+  locked: 1
   isStackable: 0
   maxStacks: 1
   isConsumable: 0
+  maxTiers: 0
+  currentTier: 0
   lockImage: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
   unlockImage: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
   upgradeSprite: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
@@ -35,9 +37,10 @@ MonoBehaviour:
   OnInfoChanged:
     m_PersistentCalls:
       m_Calls: []
-  prefabs:
-  - {fileID: 3073051003908171690, guid: c3d456a8cd75cb8438505f9899175ba2, type: 3}
-  positions:
-  - {x: 3, y: 2}
   isChildOfCore: 0
   instantiateChannel: {fileID: 11400000, guid: cff75055eba6cf5488915331f6016d84, type: 2}
+  tierDatasets:
+  - prefabs:
+    - {fileID: 3073051003908171690, guid: c3d456a8cd75cb8438505f9899175ba2, type: 3}
+    positions:
+    - {x: 2, y: 4}
