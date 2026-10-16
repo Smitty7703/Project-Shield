@@ -1,5 +1,16 @@
 sceneSetups:
+<<<<<<< Updated upstream
 - path: Assets/Scenes/MainScene.unity
+=======
+- path: Assets/Scenes/Gameplay.unity
+>>>>>>> Stashed changes
+  isLoaded: 1
+  isActive: 0
+  isSubScene: 0
+<<<<<<< Updated upstream
+=======
+- path: Assets/Scenes/UIScene.unity
   isLoaded: 1
   isActive: 1
   isSubScene: 0
+>>>>>>> Stashed changes

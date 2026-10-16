@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 432362370ff3ceb48beee8e680bd05d3, type: 3}
+  m_Name: UpgradeDB
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeDatabase
+  gameActions: {fileID: 11400000, guid: 312ee9e651ea01b4ab8925eb853d3079, type: 2}
+  milestoneData: {fileID: 11400000, guid: ded6d3aaecd102a478d74599813e6c7a, type: 2}
+  defaultUpgradeData:
+  - {fileID: 11400000, guid: a953f99db5302f14ba784c2e526bc430, type: 2}
+  - {fileID: 11400000, guid: 89950bb87df06634292939b14b7921b6, type: 2}
+  upgrades: []
+  storeSlotPrefab: {fileID: 5196885388012945824, guid: 27c6acc0f34f3df40bdf08214eef493e, type: 3}
+  OnUpgradesLoaded:
+    m_PersistentCalls:
+      m_Calls: []

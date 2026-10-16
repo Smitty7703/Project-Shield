@@ -1,1 +1,5 @@
+<<<<<<< Updated upstream
 ﻿{"cameraMode":{"drawMode":0,"name":"Shaded","section":"Shading Mode"},"sceneLighting":true,"audioPlay":false,"sceneViewState":{"m_AlwaysRefresh":false,"showFog":true,"showSkybox":true,"showFlares":true,"showImageEffects":true,"showParticleSystems":true,"showVisualEffectGraphs":true,"m_FxEnabled":true},"in2DMode":true,"pivot":{"x":177.67059326171875,"y":891.8052978515625,"z":-0.48865726590156555},"rotation":{"x":0.0,"y":0.0,"z":0.0,"w":1.0},"size":247.36007690429688,"orthographic":true}
+=======
+﻿{"cameraMode":{"drawMode":0,"name":"Shaded","section":"Shading Mode"},"sceneLighting":true,"audioPlay":false,"sceneViewState":{"m_AlwaysRefresh":false,"showFog":true,"showSkybox":true,"showFlares":true,"showImageEffects":true,"showParticleSystems":true,"showVisualEffectGraphs":true,"m_FxEnabled":true},"in2DMode":true,"pivot":{"x":502.9129943847656,"y":948.4154663085938,"z":-15.438884735107422},"rotation":{"x":0.0,"y":0.0,"z":0.0,"w":1.0},"size":1646.96630859375,"orthographic":true}
+>>>>>>> Stashed changes

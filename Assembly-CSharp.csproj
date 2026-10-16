@@ -102,11 +102,16 @@
     <Compile Include="Assets\Scripts\UpgradeManager.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\DropdownSample.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexColorCycler.cs" />
+<<<<<<< Updated upstream
     <Compile Include="Assets\Scripts\AbilityListener.cs" />
     <Compile Include="Assets\Scripts\UnlockFlagEffect.cs" />
     <Compile Include="Assets\Scripts\Projectile.cs" />
     <Compile Include="Assets\Scripts\CurrencyManager.cs" />
     <Compile Include="Assets\Scripts\UpgradeInfoPopup.cs" />
+=======
+    <Compile Include="Assets\Scripts(New)\Core\Core.cs" />
+    <Compile Include="Assets\Scripts(New)\StaticHelpers\AnimationUtils.cs" />
+>>>>>>> Stashed changes
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\ObjectSpin.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_PhoneNumberValidator.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TextConsoleSimulator.cs" />
