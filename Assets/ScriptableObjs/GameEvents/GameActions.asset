@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a0800d1ccd168f47bf10be8ac2dfc2c, type: 3}
+  m_Name: GameActions
+  m_EditorClassIdentifier: Assembly-CSharp::GameActionsSO
+  saveScript: {fileID: 11400000, guid: 6eb94dedf9235f844a062a2b722ad1c9, type: 2}
+  score: {fileID: 11400000, guid: 5ad1cf4d173dd18489e48c07786d9a40, type: 2}
+  currency: {fileID: 11400000, guid: 3248f2f4c95449547819f5bb90da5473, type: 2}
+  inventory: {fileID: 11400000, guid: 5f13412da2022c44dadb0b3667d91ba1, type: 2}
+  upgradeDatabase: {fileID: 11400000, guid: 9bd15eb7c32960149b39ad3bf5e02a8e, type: 2}
+  currentSaveData:
+    score: 0
+    currency: 0
+    inventorySlots: []
+    upgrades: []
+  OnGameLoad:
+    m_PersistentCalls:
+      m_Calls: []
+  OnSceneChange:
+    m_PersistentCalls:
+      m_Calls: []

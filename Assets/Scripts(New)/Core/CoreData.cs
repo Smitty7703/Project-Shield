@@ -28,7 +28,6 @@ public class CoreData : ScriptableObject
     {
         gameActions.OnStartGame.RemoveListener(SpawnDefaultShield);
     }
-
     public void SetCorePosition(Vector2 position)
     {
         positionChangeEvent.Invoke(position);

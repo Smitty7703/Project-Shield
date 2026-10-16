@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d0dd4c08b5e318439f1b04bd4fa2a58, type: 3}
+  m_Name: Inventory
+  m_EditorClassIdentifier: Assembly-CSharp::InventoryData
+  gameActions: {fileID: 11400000, guid: 312ee9e651ea01b4ab8925eb853d3079, type: 2}
+  score: {fileID: 11400000, guid: 5ad1cf4d173dd18489e48c07786d9a40, type: 2}
+  currency: {fileID: 11400000, guid: 3248f2f4c95449547819f5bb90da5473, type: 2}
+  slotPrefab: {fileID: 6493217131571698660, guid: f9436e817cd75e84d808ebd5fbb9372b, type: 3}
+  slotCount: 12
+  slots:
+  - slot: {fileID: 0}
+    data: {fileID: 11400000, guid: a953f99db5302f14ba784c2e526bc430, type: 2}
+    stacks: 2
+    inventoryButton: {fileID: 0}
+  - slot: {fileID: 0}
+    data: {fileID: 0}
+    stacks: 0
+    inventoryButton: {fileID: 0}
+  - slot: {fileID: 0}
+    data: {fileID: 0}
+    stacks: 0
+    inventoryButton: {fileID: 0}
+  - slot: {fileID: 0}
+    data: {fileID: 0}
+    stacks: 0
+    inventoryButton: {fileID: 0}
+  - slot: {fileID: 0}
+    data: {fileID: 0}
+    stacks: 0
+    inventoryButton: {fileID: 0}
+  - slot: {fileID: 0}
+    data: {fileID: 0}
+    stacks: 0
+    inventoryButton: {fileID: 0}
+  - slot: {fileID: 0}
+    data: {fileID: 0}
+    stacks: 0
+    inventoryButton: {fileID: 0}
+  - slot: {fileID: 0}
+    data: {fileID: 0}
+    stacks: 0
+    inventoryButton: {fileID: 0}
+  - slot: {fileID: 0}
+    data: {fileID: 0}
+    stacks: 0
+    inventoryButton: {fileID: 0}
+  - slot: {fileID: 0}
+    data: {fileID: 0}
+    stacks: 0
+    inventoryButton: {fileID: 0}
+  - slot: {fileID: 0}
+    data: {fileID: 0}
+    stacks: 0
+    inventoryButton: {fileID: 0}
+  - slot: {fileID: 0}
+    data: {fileID: 0}
+    stacks: 0
+    inventoryButton: {fileID: 0}
+  OnCreateSlot:
+    m_PersistentCalls:
+      m_Calls: []
+  OnSlotsChanged:
+    m_PersistentCalls:
+      m_Calls: []
